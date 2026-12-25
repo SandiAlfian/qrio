@@ -2,6 +2,11 @@
 
 Aplikasi web tryout interaktif — latihan soal **SKD (Seleksi Kompetensi Dasar ASN)** dengan pembahasan, riwayat nilai, dan materi pendalaman. Dibangun dengan Next.js 14 (App Router) + Supabase.
 
+<img width="1366" height="2028" alt="image" src="https://github.com/user-attachments/assets/3fb7e9eb-646b-415e-98ab-695a3c68828b" />
+
+<img width="1366" height="887" alt="image" src="https://github.com/user-attachments/assets/56bc13cd-6a6d-41b5-b518-055773618831" />
+
+
 ## Tech Stack
 
 | Komponen | Teknologi |
