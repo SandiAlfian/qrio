@@ -1,0 +1,83 @@
+# ============================================================
+# qrio-app — Next.js + Supabase
+# File private tidak boleh ikut ter-push ke GitHub.
+# ============================================================
+
+# ---------- KEAMANAN / FILE PRIVATE ----------
+# Semua file environment (berisi kredensial Supabase, API key, dll.)
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Kunci & sertifikat privat
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+id_rsa*
+id_ed25519*
+*.ppk
+
+# File rahasia umum
+*secret*
+*credential*
+*private*.txt
+
+# ---------- DEPENDENCIES ----------
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# ---------- NEXT.JS ----------
+/.next/
+/out/
+build/
+
+# ---------- PRODUKSI ----------
+.vercel
+
+# ---------- TYPESCRIPT ----------
+*.tsbuildinfo
+# next-env.d.ts tetap di-commit (dibutuhkan untuk typecheck di clone baru)
+
+# ---------- SUPABASE CLI (state lokal, bukan source) ----------
+# Berisi project-ref, pooler-url, linked-project (identitas project lokal)
+supabase/.temp/
+supabase/.branches/
+supabase/.user()
+supabase/schemas/_temp/
+
+# ---------- TEST & COVERAGE ----------
+coverage/
+
+# ---------- LOG ----------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- EDITOR / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# ---------- LAINNYA ----------
+.cache/
+tmp/
+temp/
+*.local

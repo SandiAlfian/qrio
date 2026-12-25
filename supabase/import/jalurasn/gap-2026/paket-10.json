@@ -1,0 +1,107 @@
+[
+  {
+    "replaces": "P10-TIU-01",
+    "id": "qrio-tiu-ind-10-01",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Berat badan seekor kambing tercatat selama lima bulan: 30, 33, 35, 38, dan 40 kilogram. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Berat badan berkurang setiap bulan",
+      "B": "Berat badan bertambah sekitar 2 sampai 3 kilogram tiap bulan",
+      "C": "Berat badan pasti mencapai 50 kilogram pada bulan keenam",
+      "D": "Kambing tersebut dalam kondisi tidak sehat",
+      "E": "Berat badan hanya bertambah pada musim hujan"
+    },
+    "k": "B",
+    "p": "Selisih antarbulan konsisten: +3, +2, +3, +2 kilogram. Pola ini mendukung kesimpulan kenaikan sekitar 2-3 kg per bulan; angka pasti bulan berikutnya dan penyebab tunggal tidak dapat disimpulkan.",
+    "steps": [
+      "Hitung selisih antarbulan: 3, 2, 3, 2",
+      "Pilih kesimpulan yang sesuai pola kenaikan tersebut",
+      "Tolak angka pasti dan asumsi penyebab tunggal"
+    ]
+  },
+  {
+    "replaces": "P10-TIU-02",
+    "id": "qrio-tiu-ind-10-02",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Di sebuah kampus, setiap kali jam buka perpustakaan diperpanjang hingga malam, jumlah buku yang dipinjam meningkat pada bulan berikutnya. Kesimpulan yang paling beralasan adalah...",
+    "o": {
+      "A": "Perpanjangan jam buka berpotensi meningkatkan peminjaman buku",
+      "B": "Perpustakaan membeli buku baru saat jam buka diperpanjang",
+      "C": "Mahasiswa hanya belajar pada malam hari",
+      "D": "Perpanjangan jam buka tidak berpengaruh terhadap peminjaman",
+      "E": "Peminjaman meningkat karena denda keterlambatan dihapus"
+    },
+    "k": "A",
+    "p": "Pola berulang (jam buka diperpanjang diikuti peminjaman naik) mengindikasikan pengaruh positif berbahasa kemungkinan. Opsi lain menambah fakta baru (buku baru, penghapusan denda) atau klaim absolut tanpa data.",
+    "steps": [
+      "Catat pola: jam buka diperpanjang diikuti peminjaman naik",
+      "Simpulkan pengaruh dengan bahasa kemungkinan",
+      "Tolak opsi yang menambah fakta tanpa dasar"
+    ]
+  },
+  {
+    "replaces": "P10-TIU-03",
+    "id": "qrio-tiu-ind-10-03",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah survei terhadap 500 warga menemukan 320 warga setuju perbaikan taman kota, 100 warga menolak, dan 80 warga tidak memberikan pendapat. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Seluruh warga setuju dengan perbaikan taman kota",
+      "B": "Warga yang tidak memberikan pendapat menolak perbaikan",
+      "C": "Lebih dari separuh warga yang disurvei setuju perbaikan taman kota",
+      "D": "Taman kota pasti akan diperbaiki",
+      "E": "Hanya warga muda yang disurvei dalam kegiatan tersebut"
+    },
+    "k": "C",
+    "p": "320 dari 500 (64 persen) setuju - melewati separuh, sehingga generalisasi 'lebih dari separuh' tepat. Hasil survei tidak menjamin keputusan, dan komposisi pendapat serta usia responden tidak di luar angka yang ada.",
+    "steps": [
+      "Jumlahkan porsi: 320 setuju dari 500 = 64 persen",
+      "Bandingkan dengan separuh (50 persen)",
+      "Pilih generalisasi yang didukung angka; tolak klaim mutlak"
+    ]
+  },
+  {
+    "replaces": "P10-TIU-04",
+    "id": "qrio-tiu-ind-10-04",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Harga cabai di sebuah pasar tercatat naik tiga minggu berturut-turut, lalu turun pada minggu keempat tepat setelah stok baru dari petani datang. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Harga cabai selalu naik setiap bulan",
+      "B": "Harga cabai turun setiap minggu",
+      "C": "Petani sengaja menaikkan harga cabai",
+      "D": "Harga cabai tidak berubah sama sekali",
+      "E": "Harga cabai dipengaruhi ketersediaan stok: naik sebelum stok datang dan turun setelahnya"
+    },
+    "k": "E",
+    "p": "Kenaikan tiga minggu terjadi sebelum stok masuk dan penurunan tepat bersamaan dengan kedatangan stok - keterkaitan dua peristiwa mendukung pengaruh ketersediaan stok terhadap harga. Klaim monotone tidak sesuai data.",
+    "steps": [
+      "Catat urutan: naik tiga minggu, lalu turun saat stok datang",
+      "Kaitkan perubahan harga dengan ketersediaan stok",
+      "Tolak klaim selalu naik, selalu turun, dan tanpa perubahan"
+    ]
+  },
+  {
+    "replaces": "P10-TIU-35",
+    "id": "qrio-tiu-mtx-10-01",
+    "kat": "TIU",
+    "sub": "Penalaran Matriks",
+    "q": "Perhatikan matriks berikut (dibaca baris per baris):\nBentuk berulang dalam urutan: ▲ → ● → ◆ → ▲ → ...\nBaris 1: ▲ ● ◆\nBaris 2: ● ◆ ▲\nBaris 3: ◆ ? ●\nBentuk yang tepat untuk tanda tanya adalah...",
+    "o": {
+      "A": "●",
+      "B": "◆",
+      "C": "▲",
+      "D": "△",
+      "E": "○"
+    },
+    "k": "C",
+    "p": "Siklus tiga bentuk: ▲ → ● → ◆. Tiap baris bergeser satu posisi ke kanan dalam siklus yang sama, sehingga baris 3 berurutan ◆, ▲, ● - tanda tanya pada posisi kedua adalah ▲.",
+    "steps": [
+      "Kenali siklus tiga bentuk: ▲ → ● → ◆",
+      "Perhatikan tiap baris bergeser satu posisi",
+      "Lengkapi baris 3: ◆, ▲, ● - jawabannya ▲"
+    ]
+  }
+]

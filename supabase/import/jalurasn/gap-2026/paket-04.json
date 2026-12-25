@@ -1,0 +1,212 @@
+[
+  {
+    "replaces": "P4-TIU-01",
+    "id": "qrio-tiu-ind-04-01",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Klinik kesehatan mencatat jumlah pasien flu selama enam bulan: 80, 95, 120, 140, 110, dan 90 orang. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Jumlah pasien flu selalu meningkat setiap bulan",
+      "B": "Jumlah pasien flu berfluktuasi dengan puncak pada bulan keempat",
+      "C": "Flu hanya menyerang penduduk pada bulan tertentu secara pasti",
+      "D": "Klinik kehilangan semua pasien di bulan kelima dan keenam",
+      "E": "Seluruh pasien flu berasal dari satu kampung yang sama"
+    },
+    "k": "B",
+    "p": "Deret naik dari 80 ke 140 lalu turun ke 90 menunjukkan fluktuasi dengan puncak di bulan keempat. Generalisasi harus mencerminkan seluruh rentang data, bukan hanya bagian yang naik.",
+    "steps": [
+      "Baca seluruh deret: 80 menuju 140 lalu turun ke 90",
+      "Identifikasi puncak dan arah perubahan",
+      "Tolak klaim monotone dan asumsi di luar catatan"
+    ]
+  },
+  {
+    "replaces": "P4-TIU-02",
+    "id": "qrio-tiu-ind-04-02",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Setiap pagi, lampu jalan di kawasan pabrik padam tepat saat matahari terbit, dan waktu lampu padam selalu mengikuti pergeseran waktu terbit matahari dari bulan ke bulan. Penjelasan yang paling beralasan adalah...",
+    "o": {
+      "A": "Lampu jalan di kawasan tersebut rusak serentak setiap pagi",
+      "B": "Sensor cahaya mematikan lampu secara otomatis saat pencahayaan cukup",
+      "C": "Petugas pabrik mematikan lampu pada pukul yang sama setiap pagi",
+      "D": "Sinar matahari terbit merusak komponen lampu jalan",
+      "E": "Warga kawasan mematikan lampu sebelum berangkat kerja"
+    },
+    "k": "B",
+    "p": "Pemadaman yang selalu bersamaan dengan peristiwa berubah (waktu terbit matahari bergeser tiap bulan) menunjukkan mekanisme otomatis mengikuti cahaya - bukan jadwal tetap, kebetulan, atau kerusakan.",
+    "steps": [
+      "Catat keteraturan: lampu padam saat matahari terbit dan mengikuti pergeserannya",
+      "Pilih mekanisme otomatis yang merespons pencahayaan",
+      "Tolak jadwal tetap, kerusakan, dan tindakan manual"
+    ]
+  },
+  {
+    "replaces": "P4-TIU-03",
+    "id": "qrio-tiu-ind-04-03",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah layanan angkutan umum mencatat keterisian kursi: hari kerja 85 persen, Sabtu 60 persen, dan Minggu 35 persen. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Kursi angkutan umum selalu penuh pada hari kerja",
+      "B": "Keterisian kursi selalu sama pada setiap hari",
+      "C": "Penumpang hari kerja semuanya adalah pekerja kantor",
+      "D": "Keterisian kursi cenderung lebih tinggi pada hari kerja dibanding akhir pekan",
+      "E": "Angkutan umum hanya layak beroperasi pada hari kerja"
+    },
+    "k": "D",
+    "p": "Tiga angka menunjukkan pola turun dari hari kerja ke akhir pekan (85 > 60 > 35). Kesimpulan induktif yang tepat membandingkan kelompok yang diamati tanpa klaim absolut atau informasi di luar data.",
+    "steps": [
+      "Bandingkan ketiga angka: 85, 60, 35",
+      "Pilih kesimpulan yang mencerminkan pola penurunan antarkelompok",
+      "Tolak klaim absolut dan asumsi tentang identitas penumpang"
+    ]
+  },
+  {
+    "replaces": "P4-TIU-04",
+    "id": "qrio-tiu-ind-04-04",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Pengukuran suhu udara pukul 06.00, 12.00, dan 18.00 di sebuah kota selama satu minggu menunjukkan suhu terendah selalu pada pukul 06.00 dan suhu tertinggi selalu pada pukul 12.00. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Suhu udara berubah mengikuti pola waktu pengamatan dalam sehari",
+      "B": "Suhu udara di kota tersebut pasti sama setiap harinya",
+      "C": "Kota tersebut tidak pernah mengalami pergantian musim",
+      "D": "Suhu tertinggi selalu terjadi pada malam hari",
+      "E": "Pengukuran suhu hanya akurat dilakukan pada pukul 12.00"
+    },
+    "k": "A",
+    "p": "Keteraturan yang berulang setiap hari (min pada 06.00, maks pada 12.00) mengindikasikan pola siklus suhu harian. Kesimpulan tidak boleh melampaui periode pengamatan atau bertentangan dengan catatan.",
+    "steps": [
+      "Catat keteraturan: terendah 06.00, tertinggi 12.00 setiap hari",
+      "Simpulkan pola harian yang berulang dari pengamatan tersebut",
+      "Tolak klaim di luar periode pengamatan dan yang bertentangan data"
+    ]
+  },
+  {
+    "replaces": "P4-TIU-05",
+    "id": "qrio-tiu-ind-04-05",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah pabrik memeriksa 200 produk dan menemukan 6 produk cacat. Jika produksi harian pabrik tersebut 1.000 produk, perkiraan jumlah produk cacat per hari yang paling beralasan adalah...",
+    "o": {
+      "A": "Tepat 30 produk cacat setiap hari",
+      "B": "Tidak mungkin ada produk cacat karena kualitas pabrik baik",
+      "C": "Sekitar 100 produk cacat per hari",
+      "D": "Tidak dapat diperkirakan sama sekali dari data sampel",
+      "E": "Sekitar 30 produk cacat dengan kemungkinan penyimpangan kecil"
+    },
+    "k": "E",
+    "p": "Proporsi cacat dari sampel adalah 6/200 = 3 persen. Diterapkan ke 1.000 produk menghasilkan sekitar 30 produk. Perkiraan dari sampel bersifat estimasi dengan penyimpangan wajar, bukan angka pasti.",
+    "steps": [
+      "Hitung proporsi cacat: 6 dibagi 200 = 3 persen",
+      "Terapkan ke produksi harian: 3 persen x 1.000 = 30",
+      "Pilih perkiraan bernomor tanpa klaim pasti"
+    ]
+  },
+  {
+    "replaces": "P4-TIU-06",
+    "id": "qrio-tiu-ind-04-06",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Empat kali hujan deras terjadi dan tiap kali sungai di desa tersebut meluap. Pada hujan deras kelima, sungai tidak meluap karena pintu bendungan dibuka. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Hujan deras selalu menyebabkan sungai meluap tanpa kecuali",
+      "B": "Sungai tidak pernah meluap karena pengaruh hujan deras",
+      "C": "Pintu bendungan selalu mencegah sungai meluap pada setiap kesempatan",
+      "D": "Hujan deras tidak berpengaruh sama sekali terhadap kondisi sungai",
+      "E": "Hujan deras berpotensi meluapkan sungai sepanjang faktor pendukung lain ikut berlaku"
+    },
+    "k": "E",
+    "p": "Generalisasi induktif harus memperhitungkan pengecualian yang berbasis faktor nyata (bendungan dibuka). Kesimpulan tetap berlaku dengan syarat, bukan absolut ke arah mana pun.",
+    "steps": [
+      "Catat pola: empat kali meluap, satu kali tidak dengan penyebab jelas",
+      "Simpulkan pengaruh yang tetap berlaku dengan syarat",
+      "Tolak klaim absolut ke dua arah"
+    ]
+  },
+  {
+    "replaces": "P4-TIU-07",
+    "id": "qrio-tiu-ind-04-07",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Seorang peneliti mengamati 50 pohon di tepi jalan dan menemukan 45 di antaranya tumbuh lebih rimbun pada sisi yang terkena sinar matahari pagi. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Semua pohon pasti lebih rimbun pada sisi yang terkena matahari pagi",
+      "B": "Pohon di sisi teduh tidak tumbuh sama sekali",
+      "C": "Sinar matahari pagi adalah satu-satunya penyebab kerimbunan pohon",
+      "D": "Sebagian besar pohon cenderung tumbuh lebih rimbun pada sisi yang terkena sinar matahari pagi",
+      "E": "Matahari pagi membuat pohon cepat mati"
+    },
+    "k": "D",
+    "p": "45 dari 50 pohon (90 persen) mendukung kecenderungan tersebut. Generalisasi mayoritas berbahasa 'cenderung' aman; klaim absolut, tunggal, dan tentang pohon yang tidak diamati melampaui data.",
+    "steps": [
+      "Hitung rasio: 45 dari 50 pohon",
+      "Pilih generalisasi mayoritas berbahasa kecenderungan",
+      "Tolak klaim absolut, tunggal, dan asumsi di luar pengamatan"
+    ]
+  },
+  {
+    "replaces": "P4-TIU-08",
+    "id": "qrio-tiu-ind-04-08",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Di sebuah kantor, setiap kali mesin kopi dipindah ke dekat jendela, antrean kopi pagi berkurang drastis meski jumlah karyawan dan banyaknya kopi yang diminum tetap sama. Penjelasan yang paling beralasan adalah...",
+    "o": {
+      "A": "Mesin kopi rusak setelah dipindah ke dekat jendela",
+      "B": "Jumlah karyawan di kantor tersebut berkurang",
+      "C": "Karyawan menjadi tidak suka minum kopi",
+      "D": "Karyawan datang lebih pagi dari biasanya",
+      "E": "Posisi baru membuat mesin lebih mudah dijangkau sehingga proses lebih cepat"
+    },
+    "k": "E",
+    "p": "Dengan variabel lain tetap (jumlah karyawan dan konsumsi kopi sama), perubahan satu-satunya yang tersisa adalah posisi mesin. Penjelasan paling sederhana yang selaras dengan fakta adalah kemudahan jangkauan.",
+    "steps": [
+      "Catat variabel tetap: jumlah karyawan dan konsumsi kopi sama",
+      "Kaitkan perubahan tunggal (posisi) dengan hasil (antrean berkurang)",
+      "Tolak opsi yang bertentangan dengan fakta yang diberikan"
+    ]
+  },
+  {
+    "replaces": "P4-TIU-09",
+    "id": "qrio-tiu-ind-04-09",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Produksi susu harian seekor sapi dicatat selama lima hari: 12, 14, 13, 15, dan 14 liter. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Produksi susu sapi tersebut pasti 14 liter setiap hari",
+      "B": "Produksi susu terus meningkat tanpa henti setiap hari",
+      "C": "Produksi susu berfluktuasi di sekitar 13 sampai 15 liter dengan rata-rata sekitar 14 liter",
+      "D": "Sapi tersebut tidak menghasilkan susu yang cukup untuk dijual",
+      "E": "Produksi susu hanya dipengaruhi oleh pakan sapi"
+    },
+    "k": "C",
+    "p": "Deret naik-turun di rentang 12-15 dengan total 68 liter (rata-rata 13,6) menunjukkan fluktuasi di sekitar rerata - bukan tren maupun angka pasti. Kesimpulan lain menambahkan asumsi di luar data.",
+    "steps": [
+      "Amati seluruh deret: ada kenaikan dan penurunan",
+      "Hitung pusat data: total 68 dibagi 5 = 13,6",
+      "Pilih kesimpulan fluktuasi di sekitar rerata"
+    ]
+  },
+  {
+    "replaces": "P4-TIU-35",
+    "id": "qrio-tiu-mtx-04-01",
+    "kat": "TIU",
+    "sub": "Penalaran Matriks",
+    "q": "Perhatikan matriks berikut (dibaca baris per baris):\nBentuk berulang dalam urutan: ■ → □ → ▤ → ■ → ...\nBaris 1: ■ □ ▤\nBaris 2: □ ▤ ■\nBaris 3: ▤ ? □\nBentuk yang tepat untuk tanda tanya adalah...",
+    "o": {
+      "A": "□",
+      "B": "■",
+      "C": "▤",
+      "D": "▥",
+      "E": "▦"
+    },
+    "k": "B",
+    "p": "Setiap baris bergeser satu langkah ke kanan dalam siklus tiga bentuk. Baris 3 dimulai dari ▤, sehingga urutannya ▤, ■, lalu □ - tanda tanya pada posisi kedua adalah ■.",
+    "steps": [
+      "Kenali siklus tiga bentuk: ■ → □ → ▤",
+      "Perhatikan tiap baris bergeser satu posisi ke kanan",
+      "Lengkapi baris 3: ▤, ■, □ - jawabannya ■"
+    ]
+  }
+]

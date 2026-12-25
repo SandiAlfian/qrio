@@ -1,0 +1,128 @@
+[
+  {
+    "replaces": "P7-TIU-01",
+    "id": "qrio-tiu-ind-07-01",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah kota mencatat suhu terpanas selama sepuluh hari: 31, 33, 32, 34, 33, 35, 34, 36, 35, dan 37 derajat Celsius. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Suhu kota tersebut pasti mencapai 40 derajat pada hari kesebelas",
+      "B": "Suhu harian berfluktuasi dengan kecenderungan meningkat",
+      "C": "Suhu kota tersebut selalu naik setiap hari tanpa turun",
+      "D": "Pengukuran suhu hariannya tidak akurat",
+      "E": "Kota tersebut sedang mengalami musim dingin"
+    },
+    "k": "B",
+    "p": "Deret naik-turun dengan pola puncak yang bergeser ke atas (31 hingga 37) menunjukkan fluktuasi dengan kecenderungan meningkat. Klaim titik pasti, kenaikan harian mutlak, dan musim tidak didukung data.",
+    "steps": [
+      "Amati seluruh deret: ada naik dan turun",
+      "Perhatikan puncak dan lembah bergeser ke atas",
+      "Pilih kesimpulan fluktuasi dengan kecenderungan naik"
+    ]
+  },
+  {
+    "replaces": "P7-TIU-02",
+    "id": "qrio-tiu-ind-07-02",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah bus sekolah mencatat keterlambatan: pada hari hujan 18 dari 20 perjalanan terlambat, sedangkan pada hari cerah 3 dari 20 perjalanan yang terlambat. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Bus sekolah tersebut selalu terlambat tanpa kecuali",
+      "B": "Hujan menyebabkan seluruh kendala perjalanan di jalan",
+      "C": "Keterlambatan perjalanan berpotensi lebih tinggi pada hari hujan",
+      "D": "Pada hari cerah perjalanan tidak pernah terlambat",
+      "E": "Jumlah bus sekolah berkurang saat hujan"
+    },
+    "k": "C",
+    "p": "Perbandingan 18/20 (90 persen) pada hari hujan dengan 3/20 (15 persen) pada hari cerah menunjukkan pengaruh kuat hujan terhadap keterlambatan. Generalisasi tetap berbahasa kemungkinan, bukan mutlak.",
+    "steps": [
+      "Bandingkan proporsi: 18/20 vs 3/20",
+      "Simpulkan pengaruh hujan terhadap keterlambatan",
+      "Tolak klaim absolut ke arah mana pun"
+    ]
+  },
+  {
+    "replaces": "P7-TIU-03",
+    "id": "qrio-tiu-ind-07-03",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah toko buku mencatat: dari 100 pelanggan yang masuk, 60 membeli minimal satu buku, 25 hanya melihat-lihat, dan 15 bertanya lalu pergi tanpa membeli. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Seluruh pelanggan toko tersebut akhirnya membeli buku",
+      "B": "Sebagian besar pelanggan yang masuk membeli minimal satu buku",
+      "C": "Pelanggan yang hanya melihat pasti tidak membaca buku",
+      "D": "Harga buku toko tersebut pasti termurah di kota",
+      "E": "Toko tersebut kehilangan 40 pelanggan setiap hari"
+    },
+    "k": "B",
+    "p": "60 dari 100 pelanggan (mayoritas) membeli - generalisasi 'sebagian besar' tepat. Kategori sisanya adalah perilaku yang dicatat, bukan bukti untuk klaim mutlak atau informasi di luar data.",
+    "steps": [
+      "Jumlahkan kategori: 60 membeli dari 100 pelanggan",
+      "Pilih generalisasi mayoritas yang sesuai catatan",
+      "Tolak klaim absolut dan asumsi tambahan"
+    ]
+  },
+  {
+    "replaces": "P7-TIU-04",
+    "id": "qrio-tiu-ind-07-04",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah pabrik mencatat rasio produk cacat sebelum dan sesudah perbaikan lini produksi: awalnya 24 dari 400 produk, setelah perbaikan 6 dari 400 produk. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Perbaikan lini produksi menurunkan rasio produk cacat secara signifikan",
+      "B": "Produksi pabrik tersebut berhenti setelah perbaikan",
+      "C": "Seluruh produk pabrik menjadi cacat setelah perbaikan",
+      "D": "Rasio produk cacat tidak berubah sama sekali",
+      "E": "Perbaikan lini produksi membuat semua produk sempurna"
+    },
+    "k": "A",
+    "p": "Rasio cacat turun dari 6 persen (24/400) menjadi 1,5 persen (6/400) - penurunan tiga per empat. Kesimpulan menurunkan signifikan didukung data; klaim nol cacat dan kebalikannya bertentangan dengan angka.",
+    "steps": [
+      "Hitung rasio sebelum: 24/400 = 6 persen",
+      "Hitung rasio sesudah: 6/400 = 1,5 persen",
+      "Bandingkan: turun signifikan, bukan nol"
+    ]
+  },
+  {
+    "replaces": "P7-TIU-05",
+    "id": "qrio-tiu-ind-07-05",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Di sebuah kantor, setiap kali mesin fotokopi dipindah ke ruang sebelah, keluhan antrean berkurang dalam dua minggu berikutnya meski jumlah mesin dan jam operasional tetap sama. Kesimpulan yang paling beralasan adalah...",
+    "o": {
+      "A": "Mesin fotokopi rusak setelah dipindahkan",
+      "B": "Jumlah pegawai kantor berkurang",
+      "C": "Antrean berkurang karena mesin menjadi lebih cepat rusak",
+      "D": "Jarak akses yang lebih dekat berkontribusi pada berkurangnya antrean",
+      "E": "Keluhan antrean berkurang karena mesin dipakai di luar jam kerja"
+    },
+    "k": "D",
+    "p": "Dengan jumlah mesin dan jam operasional tetap, satu-satunya perubahan adalah lokasi/akses. Hasil yang diamati (antrean berkurang) paling logis dihubungkan dengan kemudahan akses; opsi lain bertentangan dengan fakta atau tanpa dasar.",
+    "steps": [
+      "Catat variabel tetap: jumlah mesin dan jam operasional sama",
+      "Kaitkan perubahan lokasi dengan hasil pengamatan",
+      "Tolak opsi yang bertentangan dengan fakta"
+    ]
+  },
+  {
+    "replaces": "P7-TIU-35",
+    "id": "qrio-tiu-mtx-07-01",
+    "kat": "TIU",
+    "sub": "Penalaran Matriks",
+    "q": "Perhatikan matriks berikut (dibaca baris per baris):\nBentuk berulang dalam urutan: ★ → ☆ → ★ → ☆ → ...\nBaris 1: ★ ☆ ★\nBaris 2: ☆ ★ ☆\nBaris 3: ★ ☆ ?\nBentuk yang tepat untuk tanda tanya adalah...",
+    "o": {
+      "A": "☆",
+      "B": "★",
+      "C": "●",
+      "D": "○",
+      "E": "◆"
+    },
+    "k": "B",
+    "p": "Siklus dua bentuk berselang: ★ dan ☆. Baris bergeser satu posisi sehingga baris 3 berurutan ★, ☆, lalu ★ - tanda tanya pada posisi ketiga adalah ★.",
+    "steps": [
+      "Kenali siklus berselang: ★ ☆ ★ ☆",
+      "Perhatikan tiap baris bergeser satu posisi",
+      "Lengkapi baris 3: ★, ☆, lalu ★"
+    ]
+  }
+]

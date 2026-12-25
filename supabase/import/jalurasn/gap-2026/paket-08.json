@@ -1,0 +1,107 @@
+[
+  {
+    "replaces": "P8-TIU-01",
+    "id": "qrio-tiu-ind-08-01",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah lift tercatat menempuh perjalanan dari lantai 1 ke lantai 4 dalam 6 detik, lantai 2 ke lantai 5 dalam 6 detik, dan lantai 3 ke lantai 6 dalam 6 detik. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Lift selalu membutuhkan tepat 6 detik untuk setiap perjalanan",
+      "B": "Lift selalu membutuhkan 6 detik untuk menempuh tiga lantai",
+      "C": "Lift berhenti di setiap lantai yang dilewati",
+      "D": "Kecepatan lift berubah setiap hari",
+      "E": "Lift hanya beroperasi dari lantai 1"
+    },
+    "k": "B",
+    "p": "Tiga pengamatan dengan jarak sama (tiga lantai) selalu memakan waktu 6 detik - generalisasi aman untuk kondisi yang diuji. Klaim untuk semua perjalanan, perilaku berhenti, dan operasi tertentu melampaui data.",
+    "steps": [
+      "Catat: tiga perjalanan, jarak sama, waktu sama 6 detik",
+      "Batasi generalisasi pada kondisi yang diuji",
+      "Tolak peluasan klaim ke kondisi lain"
+    ]
+  },
+  {
+    "replaces": "P8-TIU-02",
+    "id": "qrio-tiu-ind-08-02",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Pada pukul 17.00 setiap hari kerja, peron stasiun selalu terlihat padat, sedangkan pada pukul 10.00 peron hampir kosong. Penjelasan yang paling beralasan adalah...",
+    "o": {
+      "A": "Peron stasiun menjadi lebih luas pada sore hari",
+      "B": "Stasiun tersebut hanya buka pada sore hari",
+      "C": "Waktu 17.00 bertepatan dengan jam pulang kerja sehingga penumpang berkumpul",
+      "D": "Penumpang sengaja menunggu di peron demi hiburan",
+      "E": "Pada pukul 10.00 seluruh penduduk sudah pulang ke rumah"
+    },
+    "k": "C",
+    "p": "Pola harian peron padat pada jam pulang kerja dan sepi di jam produktif paling logis dijelaskan oleh kegiatan kerja-kantor. Opsi lain bertentangan dengan kebiasaan umum atau membutuhkan data tambahan.",
+    "steps": [
+      "Catat pola: padat 17.00, sepi 10.00 pada hari kerja",
+      "Kaitkan dengan kegiatan rutin masyarakat",
+      "Tolak penjelasan yang bertentangan dengan kebiasaan umum"
+    ]
+  },
+  {
+    "replaces": "P8-TIU-03",
+    "id": "qrio-tiu-ind-08-03",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah sekolah membandingkan hasil ulangan dua kelas: kelas A memperoleh rata-rata 78 dengan 28 dari 30 siswa memperoleh nilai di atas 60, kelas B memperoleh rata-rata 70 dengan 20 dari 30 siswa memperoleh nilai di atas 60. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Kelas B memiliki siswa yang lebih pintar",
+      "B": "Ujian untuk kelas B lebih sulit daripada kelas A",
+      "C": "Seluruh siswa kelas A memperoleh nilai sempurna",
+      "D": "Kelas A unggul pada rata-rata maupun jumlah siswa di atas 60",
+      "E": "Rata-rata kelas A pasti berada di angka 100"
+    },
+    "k": "D",
+    "p": "Dua metrik yang sama-sama mengunggulkan kelas A (78 > 70 dan 28 > 20) mendukung kesimpulan perbandingan langsung. Penyebab perbedaan (tingkat kesulitan, kecerdasan) tidak dapat disimpulkan dari hasil ujian.",
+    "steps": [
+      "Bandingkan rata-rata: 78 vs 70",
+      "Bandingkan jumlah nilai di atas 60: 28 vs 20",
+      "Pilih kesimpulan perbandingan; tolak asumsi penyebab"
+    ]
+  },
+  {
+    "replaces": "P8-TIU-04",
+    "id": "qrio-tiu-ind-08-04",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Jumlah pengunjung perpustakaan tercatat: Januari 200, Februari 210, Maret 215, April 430, dan Mei 450 orang. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Jumlah pengunjung turun setiap bulan",
+      "B": "Perpustakaan tutup selama bulan Maret",
+      "C": "Jumlah pengunjung selalu tepat 450 orang",
+      "D": "Jumlah pengunjung naik dua kali lipat mulai April dibanding kuartal pertama",
+      "E": "Lonjakan bulan April pasti berlanjut selamanya"
+    },
+    "k": "D",
+    "p": "Kuartal pertama relatif datar (200-215) lalu melonjak menjadi sekitar dua kali lipat (430-450) sejak April. Kesimpulan pergeseran tingkat pengunjung didukung data; klaim turun, tutup, angka pasti, dan ekstrapolasi selamanya tidak.",
+    "steps": [
+      "Bandingkan dua periode: 200-215 vs 430-450",
+      "Kenali lonjakan sekitar dua kali lipat sejak April",
+      "Tolak klaim absolut dan ekstrapolasi tanpa dasar"
+    ]
+  },
+  {
+    "replaces": "P8-TIU-35",
+    "id": "qrio-tiu-mtx-08-01",
+    "kat": "TIU",
+    "sub": "Penalaran Matriks",
+    "q": "Perhatikan matriks berikut (dibaca kolom per kolom):\nAturan: tiap kolom memuat bentuk yang sama pada ketiga baris, dan tiap baris memakai tiga bentuk berbeda.\nBaris 1: ● ○ ★\nBaris 2: ● ○ ★\nBaris 3: ● ? ★\nBentuk yang tepat untuk tanda tanya adalah...",
+    "o": {
+      "A": "★",
+      "B": "●",
+      "C": "○",
+      "D": "△",
+      "E": "■"
+    },
+    "k": "C",
+    "p": "Kolom kedua berisi ○ pada baris 1 dan 2, sehingga menurut aturan kolom yang sama, baris 3 pada kolom kedua juga ○ - sekaligus memenuhi syarat tiga bentuk berbeda dalam satu baris.",
+    "steps": [
+      "Kenali aturan: satu bentuk per kolom untuk tiga baris",
+      "Lihat kolom kedua: ● bukan, ○ pada dua baris pertama",
+      "Isi tanda tanya dengan ○"
+    ]
+  }
+]

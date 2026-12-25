@@ -1,0 +1,149 @@
+[
+  {
+    "replaces": "P5-TIU-06",
+    "id": "qrio-tiu-mtx-05-01",
+    "kat": "TIU",
+    "sub": "Penalaran Matriks",
+    "q": "Perhatikan matriks berikut (dibaca baris per baris):\nArah panah berputar searah jarum jam: → ↓ ← ↑ → ...\nBaris 1: → ↓ ←\nBaris 2: ↓ ← ↑\nBaris 3: ← ↑ ?\nArah panah yang tepat untuk tanda tanya adalah...",
+    "o": {
+      "A": "↑",
+      "B": "→",
+      "C": "↓",
+      "D": "←",
+      "E": "↗"
+    },
+    "k": "B",
+    "p": "Siklus arah panah memiliki empat tahap: → ↓ ← ↑. Tiap baris bergeser satu tahap ke kanan dalam siklus yang sama, sehingga baris 3 berurutan ←, ↑, lalu →.",
+    "steps": [
+      "Kenali siklus empat arah: → ↓ ← ↑",
+      "Perhatikan tiap baris bergeser satu tahap",
+      "Lengkapi baris 3: ←, ↑, lalu →"
+    ]
+  },
+  {
+    "replaces": "P5-TIU-07",
+    "id": "qrio-tiu-mtx-05-02",
+    "kat": "TIU",
+    "sub": "Penalaran Matriks",
+    "q": "Perhatikan matriks berikut (dibaca baris per baris):\nSetiap baris bergeser satu sel ke kiri dengan mengulang pola baris sebelumnya.\nBaris 1: ●○  ○●  ●●\nBaris 2: ○●  ●●  ●○\nBaris 3: ●●  ●○  ?\nIsi sel yang tepat untuk tanda tanya adalah...",
+    "o": {
+      "A": "○●",
+      "B": "●●",
+      "C": "●○",
+      "D": "○○",
+      "E": "●●●"
+    },
+    "k": "A",
+    "p": "Baris 2 adalah baris 1 yang bergeser satu sel ke kiri: ○●, ●●, ●○. Penerapan aturan yang sama pada baris 2 menghasilkan baris 3: ●●, ●○, lalu ○●.",
+    "steps": [
+      "Kenali aturan: geser satu sel ke kiri, sel terakhir pindah ke depan",
+      "Uji aturan pada baris 1 -> baris 2",
+      "Terapkan ke baris 3: ●●, ●○, lalu ○●"
+    ]
+  },
+  {
+    "replaces": "P5-TIU-08",
+    "id": "qrio-tiu-mtx-05-03",
+    "kat": "TIU",
+    "sub": "Penalaran Matriks",
+    "q": "Perhatikan matriks berikut (dibaca baris per baris):\nSetiap baris berisi tiga belah ketupat berselang isi (terisi dan kosong), dan baris berikutnya memulai dengan keadaan berlawanan.\nBaris 1: ◆ ◇ ◆\nBaris 2: ◇ ◆ ◇\nBaris 3: ◆ ? ◆\nBentuk yang tepat untuk tanda tanya adalah...",
+    "o": {
+      "A": "◇",
+      "B": "◆",
+      "C": "●",
+      "D": "○",
+      "E": "■"
+    },
+    "k": "A",
+    "p": "Pola berselang dimulai dari keadaan berlawanan tiap baris: baris ganjil diawali ◆, baris genap diawali ◇. Baris 3 ganjil, sehingga urutannya ◆, ◇, ◆ - tanda tanya adalah ◇.",
+    "steps": [
+      "Kenali pola berselang isi: ◆ ◇ ◆",
+      "Perhatikan tiap baris memulai keadaan berlawanan",
+      "Lengkapi baris 3: ◆, ◇, ◆ - jawabannya ◇"
+    ]
+  },
+  {
+    "replaces": "P5-TIU-09",
+    "id": "qrio-tiu-mtx-05-04",
+    "kat": "TIU",
+    "sub": "Penalaran Matriks",
+    "q": "Perhatikan matriks berikut (dibaca baris per baris):\nTiap sel memuat sejumlah segitiga (△) yang bertambah satu dari kiri ke kanan, dan tiap baris dimulai dengan satu segitiga lebih banyak dari baris sebelumnya.\nBaris 1: △ | △△ | △△△\nBaris 2: △△ | △△△ | △△△△\nBaris 3: △△△ | △△△△ | ?\nIsi sel yang tepat untuk tanda tanya adalah...",
+    "o": {
+      "A": "△",
+      "B": "△△",
+      "C": "△△△",
+      "D": "△△△△",
+      "E": "△△△△△"
+    },
+    "k": "E",
+    "p": "Jumlah segitiga berurutan tiap baris dimulai dari nilai baris sebelumnya. Baris 3 bermula dari tiga, lalu empat, sehingga sel terakhir berisi lima segitiga.",
+    "steps": [
+      "Baca aturan bertambah satu per sel dan per baris",
+      "Lengkapi deret baris 3: tiga, empat, lalu lima",
+      "Pilih sel berisi lima segitiga"
+    ]
+  },
+  {
+    "replaces": "P5-TIU-26",
+    "id": "qrio-tiu-ind-05-01",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah aplikasi mencatat jumlah pengguna aktif selama lima bulan: 200, 260, 340, 440, dan 560 ribu. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Jumlah pengguna pasti berhenti bertambah di angka 560 ribu",
+      "B": "Pertumbuhan pengguna melambat dari bulan ke bulan",
+      "C": "Aplikasi kehilangan pengguna aktif setiap bulan",
+      "D": "Pertumbuhan pengguna mengalami percepatan dari bulan ke bulan",
+      "E": "Pertumbuhan pengguna hanya terjadi karena iklan berbayar"
+    },
+    "k": "D",
+    "p": "Selisih antarbulan makin besar: +60, +80, +100, +120 ribu. Selisih yang membesar menandakan percepatan pertumbuhan, bukan perlambatan. Klaim berhenti dan penyebab tunggal di luar data.",
+    "steps": [
+      "Hitung selisih antarbulan: 60, 80, 100, 120",
+      "Perhatikan selisihnya makin besar",
+      "Pilih kesimpulan percepatan pertumbuhan"
+    ]
+  },
+  {
+    "replaces": "P5-TIU-27",
+    "id": "qrio-tiu-ind-05-02",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah restoran mencatat: dengan stok awal yang sama setiap hari, menu ikan selalu habis sebelum pukul 13.00 sementara menu daging masih tersisa hingga restoran tutup. Kesimpulan yang paling beralasan adalah...",
+    "o": {
+      "A": "Harga menu ikan pasti lebih mahal daripada menu daging",
+      "B": "Menu daging hanya dimasak setelah pukul 13.00",
+      "C": "Pelanggan restoran tersebut lebih menyukai menu ikan dibanding menu daging",
+      "D": "Restoran tersebut hanya buka pada pagi hari",
+      "E": "Menu ikan harus dibuang karena cepat rusak"
+    },
+    "k": "C",
+    "p": "Dengan stok awal yang dikendalikan sama, perbedaan hasil (ikan habis, daging tersisa) paling baik dijelaskan oleh preferensi pelanggan. Harga, jam masak, jam buka, dan pembuangan tidak didukung data yang diberikan.",
+    "steps": [
+      "Catat variabel tetap: stok awal sama setiap hari",
+      "Bandingkan hasil: ikan habis, daging tersisa",
+      "Pilih penjelasan preferensi pelanggan; tolak asumsi lain"
+    ]
+  },
+  {
+    "replaces": "P5-TIU-28",
+    "id": "qrio-tiu-ind-05-03",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah sekolah memeriksa 40 siswa dan menemukan 28 siswa di antaranya membawa bekal dari rumah. Kesimpulan yang paling tepat tentang siswa sekolah tersebut adalah...",
+    "o": {
+      "A": "Seluruh siswa sekolah tersebut membawa bekal dari rumah",
+      "B": "Sebagian besar siswa membawa bekal dari rumah",
+      "C": "Pasti hanya siswa laki-laki yang membawa bekal",
+      "D": "Siswa yang tidak membawa bekal pasti tidak sarapan",
+      "E": "Jumlah siswa pembawa bekal berkurang setiap hari"
+    },
+    "k": "B",
+    "p": "28 dari 40 siswa (70 persen) membawa bekal - generalisasi 'sebagian besar' tepat. Klaim seluruh, pembagian jenis kelamin, alasan sarapan, dan tren harian tidak didukung sampel yang diperiksa.",
+    "steps": [
+      "Hitung rasio: 28 dari 40 = 70 persen",
+      "Pilih generalisasi mayoritas",
+      "Tolak klaim absolut dan asumsi di luar sampel"
+    ]
+  }
+]

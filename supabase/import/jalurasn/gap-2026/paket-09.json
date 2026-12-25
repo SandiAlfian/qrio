@@ -1,0 +1,86 @@
+[
+  {
+    "replaces": "P9-TIU-01",
+    "id": "qrio-tiu-ind-09-01",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah angkutan kota mencatat waktu tempuh rute pagi selama lima hari: 25, 28, 26, 30, dan 27 menit. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Waktu tempuh selalu tepat 27 menit setiap hari",
+      "B": "Waktu tempuh meningkat terus tanpa penurunan",
+      "C": "Waktu tempuh berfluktuasi di rentang 25 sampai 30 menit",
+      "D": "Rute tersebut macet hanya pada hari kerja tertentu",
+      "E": "Sopir sengaja melambat setiap hari"
+    },
+    "k": "C",
+    "p": "Deret naik-turun di rentang 25-30 menit menunjukkan fluktuasi wajar waktu tempuh, bukan angka pasti maupun tren monotone. Penyebab (macet, niat sopir) tidak tercatat dalam data.",
+    "steps": [
+      "Amati seluruh deret: ada naik dan turun",
+      "Tentukan rentang nilai: 25 sampai 30",
+      "Pilih kesimpulan fluktuasi; tolak klaim pasti dan asumsi"
+    ]
+  },
+  {
+    "replaces": "P9-TIU-02",
+    "id": "qrio-tiu-ind-09-02",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah kebun binatang mencatat rata-rata pengunjung: hari libur 1.200 orang dan hari biasa 600 orang. Dalam satu bulan terdapat 12 hari libur dan 18 hari biasa. Perkiraan jumlah pengunjung bulan tersebut yang paling beralasan adalah...",
+    "o": {
+      "A": "Tepat 18.000 pengunjung",
+      "B": "Sekitar 7.200 pengunjung",
+      "C": "Sekitar 25.200 pengunjung",
+      "D": "Pasti lebih dari 50.000 pengunjung",
+      "E": "Tidak mungkin menghitung jumlah pengunjung"
+    },
+    "k": "C",
+    "p": "Kontribusi hari libur 12 x 1.200 = 14.400 dan hari biasa 18 x 600 = 10.800, berjumlah sekitar 25.200. Karena dasarnya rata-rata, hasilnya perkiraan yang wajar, bukan angka pasti atau kelipatan yang salah.",
+    "steps": [
+      "Hitung kontribusi hari libur: 12 x 1.200 = 14.400",
+      "Hitung kontribusi hari biasa: 18 x 600 = 10.800",
+      "Jumlahkan: sekitar 25.200 pengunjung"
+    ]
+  },
+  {
+    "replaces": "P9-TIU-03",
+    "id": "qrio-tiu-ind-09-03",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Pada ujian praktik mengemudi, 9 dari 10 peserta memperoleh kelulusan pada percobaan kedua setelah sebelumnya tidak lulus pada percobaan pertama. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Seluruh peserta pasti lulus pada percobaan pertama",
+      "B": "Ujian praktik tersebut sangat mudah bagi semua orang",
+      "C": "Peserta yang gagal pasti gagal selamanya",
+      "D": "Latihan berulang berpotensi meningkatkan kelulusan pada peserta yang sebelumnya tidak lulus",
+      "E": "Hanya orang dewasa yang boleh mengikuti ujian tersebut"
+    },
+    "k": "D",
+    "p": "9 dari 10 peserta berpindah dari tidak lulus ke lulus setelah percobaan ulang - generalisasi 'berpotensi meningkat' didukung data. Klaim pertama, kepastian gagal selamanya, dan informasi di luar catatan tidak.",
+    "steps": [
+      "Catat perubahan: 9 dari 10 berpindah ke lulus setelah ulangan",
+      "Simpulkan pengaruh latihan berulang secara kemungkinan",
+      "Tolak klaim absolut dan informasi di luar catatan"
+    ]
+  },
+  {
+    "replaces": "P9-TIU-04",
+    "id": "qrio-tiu-ind-09-04",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah restoran mencatat pendapatan akhir pekan selama delapan minggu: 8, 9, 8, 10, 9, 11, 10, dan 12 juta rupiah. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Pendapatan akhir pekan berfluktuasi dengan kecenderungan meningkat",
+      "B": "Pendapatan turun setiap minggu",
+      "C": "Pendapatan minggu depan pasti 12 juta rupiah",
+      "D": "Restoran tersebut tidak memiliki pelanggan tetap",
+      "E": "Pendapatan hanya dipengaruhi oleh harga menu"
+    },
+    "k": "A",
+    "p": "Deret naik-turun dengan lembah yang naik (8, 8, 9, 10) dan puncak yang naik (9, 10, 11, 12) menunjukkan fluktuasi dengan kecenderungan meningkat. Klaim pasti, turun, dan penyebab tunggal tidak didukung.",
+    "steps": [
+      "Amati pola naik-turun pada deret",
+      "Perhatikan lembah dan puncak bergeser ke atas",
+      "Pilih kesimpulan fluktuasi dengan kecenderungan naik"
+    ]
+  }
+]

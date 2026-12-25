@@ -1,0 +1,23 @@
+[
+  {
+    "replaces": "P3-TIU-32",
+    "id": "qrio-tiu-ind-03-01",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah sekolah mencatat 30 kelompok paskibra yang mengikuti lomba. Setelah lomba, 24 kelompok tercatat memiliki anggota dengan sikap disiplin yang lebih tertib dibanding sebelumnya. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Seluruh anggota kelompok paskibra pasti menjadi disiplin setelah lomba",
+      "B": "Hanya kelompok paskibra di sekolah tersebut yang menghasilkan anggota disiplin",
+      "C": "Latihan paskibra berpotensi meningkatkan kedisiplinan pada sebagian besar kelompok",
+      "D": "Disiplin hanya dapat datang dari mengikuti lomba paskibra",
+      "E": "Kelompok yang tidak mengikuti lomba tidak memiliki anggota disiplin"
+    },
+    "k": "C",
+    "p": "24 dari 30 kelompok (80%) menunjukkan perbaikan - generalisasi 'sebagian besar' dan 'berpotensi' aman. Klaim selalu/satu-satunya dan perbandingan dengan kelompok yang tidak diamati melampaui data.",
+    "steps": [
+      "Hitung rasio: 24 dari 30 kelompok membaik",
+      "Pilih kesimpulan mayoritas berbahasa kemungkinan",
+      "Tolak klaim absolut dan asumsi soal kelompok yang tidak diamati"
+    ]
+  }
+]

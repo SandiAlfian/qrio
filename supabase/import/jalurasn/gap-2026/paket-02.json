@@ -1,0 +1,107 @@
+[
+  {
+    "replaces": "P2-TIU-01",
+    "id": "qrio-tiu-ind-02-01",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah perpustakaan mencatat peminjaman buku selama satu minggu: Senin 40, Selasa 45, Rabu 50, Kamis 55, dan Jumat 60 eksemplar. Kesimpulan yang paling tepat dari data tersebut adalah...",
+    "o": {
+      "A": "Peminjaman buku selalu mencapai 60 eksemplar setiap akhir pekan",
+      "B": "Jumlah peminjaman cenderung meningkat dari awal hingga akhir hari kerja",
+      "C": "Jumlah peminjaman pasti menurun setelah hari Jumat",
+      "D": "Buku hanya dipinjam pada hari-hari kerja tanpa kecuali",
+      "E": "Seluruh peminjam buku adalah pelajar sekolah"
+    },
+    "k": "B",
+    "p": "Data menunjukkan kenaikan teratur dari 40 ke 60 sepanjang hari kerja. Kesimpulan induktif hanya boleh mencakup kecenderungan yang tampak pada rentang data, bukan klaim mutlak atau informasi di luar catatan.",
+    "steps": [
+      "Catat pola: 40, 45, 50, 55, 60 - naik teratur",
+      "Pilih kesimpulan yang sesuai dengan rentang hari kerja",
+      "Tolak opsi dengan kata mutlak atau data di luar catatan"
+    ]
+  },
+  {
+    "replaces": "P2-TIU-02",
+    "id": "qrio-tiu-ind-02-02",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Di sebuah kota, setiap kali stasiun kereta baru dibuka, jumlah warung makan di sekitarnya bertambah dalam enam bulan berikutnya. Kesimpulan yang paling beralasan adalah...",
+    "o": {
+      "A": "Warung makan hanya dapat dibuka di kawasan stasiun kereta",
+      "B": "Stasiun kereta menyebabkan seluruh warung makan di kota menjadi ramai",
+      "C": "Kawasan stasiun berpotensi menarik lebih banyak usaha makanan",
+      "D": "Setiap stasiun kereta pasti dikelilingi puluhan warung makan",
+      "E": "Warung makan yang ada menyebabkan stasiun kereta dibuka"
+    },
+    "k": "C",
+    "p": "Pola yang berulang (pembukaan stasiun diikuti bertambahnya warung) mengindikasikan kecenderungan, bukan sebab-mutlak. Bahasa 'berpotensi' mencakup data tanpa melampaui bukti yang ada.",
+    "steps": [
+      "Catat pola: pembukaan stasiun diikuti warung makan bertambah",
+      "Pilih kesimpulan berbahasa kecenderungan",
+      "Tolak klaim mutlak dan pembalikan sebab-akibat"
+    ]
+  },
+  {
+    "replaces": "P2-TIU-03",
+    "id": "qrio-tiu-ind-02-03",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Seorang guru mencatat hasil ulangan harian kelasnya: 12 siswa memperoleh nilai di atas 80, 15 siswa memperoleh nilai 60 sampai 80, dan 3 siswa memperoleh nilai di bawah 60. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Seluruh siswa kelas tersebut sudah menguasai materi dengan baik",
+      "B": "Rata-rata nilai kelas tersebut pasti berada di atas 80",
+      "C": "Sebagian besar siswa memperoleh nilai minimal 60",
+      "D": "Tiga siswa dengan nilai di bawah 60 tidak pernah belajar",
+      "E": "Ulangan tersebut terlalu mudah bagi seluruh siswa"
+    },
+    "k": "C",
+    "p": "Sebanyak 27 dari 30 siswa (90%) memperoleh minimal 60 - generalisasi 'sebagian besar' aman. Klaim rata-rata pasti di atas 80 dan alasan di luar catatan tidak dapat disimpulkan dari data.",
+    "steps": [
+      "Jumlahkan kategori: 12 + 15 = 27 dari 30 siswa",
+      "Pilih generalisasi mayoritas tanpa klaim pasti",
+      "Abaikan opsi yang menambah asumsi di luar catatan"
+    ]
+  },
+  {
+    "replaces": "P2-TIU-04",
+    "id": "qrio-tiu-ind-02-04",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Data penjualan tiket wisata selama lima tahun terakhir menunjukkan angka 70, 85, 95, 110, dan 125 ribu tiket. Prediksi yang paling beralasan untuk tahun berikutnya adalah...",
+    "o": {
+      "A": "Penjualan pasti mencapai 140 ribu tiket",
+      "B": "Penjualan akan turun karena sudah mencapai angka tertinggi",
+      "C": "Penjualan stagnan di angka 125 ribu tiket",
+      "D": "Penjualan cenderung naik lagi, sekitar 135 sampai 140 ribu tiket",
+      "E": "Penjualan hanya naik karena jumlah wisatawan berkurang"
+    },
+    "k": "D",
+    "p": "Kenaikan per tahun relatif stabil (+15, +10, +15, +15), sehingga proyeksi wajar untuk tahun berikutnya adalah kenaikan serupa menjadi sekitar 135-140 ribu. Proyeksi tetap perkiraan, bukan kepastian.",
+    "steps": [
+      "Hitung selisih antartahun: +15, +10, +15, +15",
+      "Proyeksikan kenaikan serupa untuk tahun berikutnya",
+      "Tolak klaim pasti dan arah yang bertentangan dengan data"
+    ]
+  },
+  {
+    "replaces": "P2-TIU-34",
+    "id": "qrio-tiu-mtx-02-01",
+    "kat": "TIU",
+    "sub": "Penalaran Matriks",
+    "q": "Perhatikan matriks berikut (dibaca baris per baris):\nBentuk berulang dalam urutan: ● → ◐ → ○ → ● → ...\nBaris 1: ● ◐ ○\nBaris 2: ◐ ○ ●\nBaris 3: ○ ● ?\nBentuk yang tepat untuk tanda tanya adalah...",
+    "o": {
+      "A": "●",
+      "B": "◐",
+      "C": "○",
+      "D": "★",
+      "E": "■"
+    },
+    "k": "B",
+    "p": "Setiap baris bergeser satu langkah ke kanan dalam siklus tiga bentuk. Baris 3 dimulai dari ○, sehingga urutannya ○, ●, lalu ◐ sebagai bentuk berikutnya setelah ● dalam siklus.",
+    "steps": [
+      "Kenali siklus bentuk: ● → ◐ → ○ → ●",
+      "Perhatikan tiap baris bergeser satu posisi ke kanan",
+      "Lengkapi baris 3: ○, ●, lalu ◐"
+    ]
+  }
+]

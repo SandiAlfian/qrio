@@ -1,0 +1,128 @@
+[
+  {
+    "replaces": "P6-TIU-01",
+    "id": "qrio-tiu-ind-06-01",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah warung mencatat pembelian kopi dari 50 pembeli di setiap waktu: pagi 40 orang membeli kopi, siang 25 orang, dan sore 10 orang. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Seluruh pembeli warung tersebut menyukai kopi",
+      "B": "Jumlah pembeli warung berkurang dari pagi ke sore",
+      "C": "Warung tersebut hanya menjual kopi pada pagi hari",
+      "D": "Pembelian kopi cenderung menurun dari pagi ke sore",
+      "E": "Kopi paling banyak terjual pada sore hari"
+    },
+    "k": "D",
+    "p": "Jumlah pembeli tetap 50 pada tiap waktu, sehingga penurunan dari 40 ke 25 ke 10 mencerminkan menurunnya pembelian kopi - bukan berkurangnya pembeli. Generalisasi tidak boleh melampaui apa yang dicatat.",
+    "steps": [
+      "Bandingkan proporsi: 40, 25, 10 dari 50 tiap waktu",
+      "Sadari jumlah pembeli tetap sama",
+      "Pilih pola penurunan pembelian kopi"
+    ]
+  },
+  {
+    "replaces": "P6-TIU-02",
+    "id": "qrio-tiu-ind-06-02",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Sebuah taman kota menyemprot air pada rumput yang sama dua kali sehari selama seminggu. Rumput yang disiram tetap hijau, sementara rumput di sebelahnya yang tidak disiram menguning. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Seluruh rumput di kota tersebut pasti berwarna hijau",
+      "B": "Penyemprotan air berpotensi menjaga rumput tetap hijau pada periode tersebut",
+      "C": "Rumput hanya dapat hidup jika disemprot dua kali sehari",
+      "D": "Rumput sebelah menguning karena kekurangan sinar matahari",
+      "E": "Air semprotan membuat rumput tumbuh lebih cepat dari biasanya"
+    },
+    "k": "B",
+    "p": "Perbandingan terkontrol (disiram vs tidak) pada periode pengamatan mendukung pengaruh penyemprotan. Klaim absolut, penyebab alternatif tanpa data, dan hal-hal yang tidak diukur (kecepatan tumbuh) tidak dapat disimpulkan.",
+    "steps": [
+      "Catat perbandingan: disiram hijau, tidak disiram menguning",
+      "Batasasi kesimpulan pada periode yang diamati",
+      "Tolak klaim absolut dan asumsi di luar pengamatan"
+    ]
+  },
+  {
+    "replaces": "P6-TIU-03",
+    "id": "qrio-tiu-ind-06-03",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Jumlah siswa yang hadir di sebuah kelas selama enam hari berturut-turut tercatat: 28, 26, 24, 22, 20, dan 18 siswa. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Kehadiran siswa berkurang dua orang setiap hari dengan tren menurun",
+      "B": "Kehadiran siswa pasti menjadi nol setelah sembilan hari",
+      "C": "Seluruh siswa kelas tersebut tidak ingin belajar",
+      "D": "Jumlah kehadiran akan segera naik kembali",
+      "E": "Jumlah siswa kelas tersebut hanya 18 orang"
+    },
+    "k": "A",
+    "p": "Selisih tetap -2 per hari menunjukkan penurunan teratur sesuai data. Ekstrapolasi sampai nol, asumsi niat siswa, tren naik, dan jumlah total kelas tidak dapat disimpulkan dari catatan kehadiran.",
+    "steps": [
+      "Hitung selisih antarhari: selalu berkurang 2",
+      "Pilih kesimpulan yang sesuai pola data",
+      "Tolak ekstrapolasi pasti dan asumsi di luar catatan"
+    ]
+  },
+  {
+    "replaces": "P6-TIU-04",
+    "id": "qrio-tiu-ind-06-04",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Enam dari delapan tanaman tomat yang diberi pupuk memberi hasil dua kali lipat dari biasanya, sementara dua tanaman lainnya tidak menunjukkan perubahan. Kesimpulan yang paling tepat adalah...",
+    "o": {
+      "A": "Pupuk pasti selalu meningkatkan hasil dua kali lipat",
+      "B": "Pupuk tidak berpengaruh sama sekali terhadap hasil tanaman",
+      "C": "Dua tanaman yang tidak berubah pasti mengalami kerusakan",
+      "D": "Pupuk berpotensi meningkatkan hasil pada sebagian besar tanaman dengan kemungkinan faktor lain pada sisanya",
+      "E": "Semua tanaman seharusnya memberi hasil dua kali lipat"
+    },
+    "k": "D",
+    "p": "Enam dari delapan (mayoritas) merespons pupuk; dua sisanya menunjukkan respons berbeda yang penyebabnya belum diketahui. Generalisasi induktif yang tepat menyertakan kemungkinan faktor lain, bukan klaim mutlak.",
+    "steps": [
+      "Hitung hasil: 6 dari 8 tanaman merespons",
+      "Akui pengecualian tanpa menebak penyebabnya",
+      "Pilih kesimpulan mayoritas berbahasa kemungkinan"
+    ]
+  },
+  {
+    "replaces": "P6-TIU-05",
+    "id": "qrio-tiu-ind-06-05",
+    "kat": "TIU",
+    "sub": "Penalaran Induktif",
+    "q": "Di sebuah perpustakaan, buku tata bahasa selalu dipinjam lebih banyak pada minggu menjelang ujian dibanding minggu biasa. Penjelasan yang paling beralasan adalah...",
+    "o": {
+      "A": "Buku tata bahasa dicetak lebih baru pada minggu ujian",
+      "B": "Siswa membutuhkan bahan tata bahasa untuk menghadapi ujian",
+      "C": "Perpustakaan menambah stok buku tata bahasa pada minggu ujian",
+      "D": "Perpustakaan tutup pada minggu-bulan biasa",
+      "E": "Buku tata bahasa hanya boleh dipinjam saat ujian"
+    },
+    "k": "B",
+    "p": "Keterlibatan waktu (menjelang ujian) dengan lonjakan peminjaman bahan belajar paling baik dijelaskan oleh kebutuhan siswa menyiapkan ujian. Penjelasan lain membutuhkan informasi yang tidak ada dalam catatan.",
+    "steps": [
+      "Catat keterkaitan waktu: peminjaman naik menjelang ujian",
+      "Pilih penjelasan paling sederhana yang selaras dengan konteks",
+      "Tolak opsi yang membutuhkan data tambahan"
+    ]
+  },
+  {
+    "replaces": "P6-TIU-35",
+    "id": "qrio-tiu-mtx-06-01",
+    "kat": "TIU",
+    "sub": "Penalaran Matriks",
+    "q": "Perhatikan matriks berikut (dibaca baris per baris):\nOrientasi segitiga berputar searah jarum jam: △ → ◁ → ▽ → ▷ → △ → ...\nBaris 1: △ ◁ ▽\nBaris 2: ◁ ▽ ▷\nBaris 3: ▽ ▷ ?\nBentuk yang tepat untuk tanda tanya adalah...",
+    "o": {
+      "A": "▷",
+      "B": "◁",
+      "C": "△",
+      "D": "▽",
+      "E": "■"
+    },
+    "k": "C",
+    "p": "Siklus orientasi memiliki empat tahap: △ ◁ ▽ ▷. Tiap baris bergeser satu tahap dalam siklus yang sama, sehingga baris 3 berurutan ▽, ▷, lalu kembali ke △.",
+    "steps": [
+      "Kenali siklus empat orientasi: △ ◁ ▽ ▷",
+      "Perhatikan tiap baris bergeser satu tahap",
+      "Lengkapi baris 3: ▽, ▷, lalu △"
+    ]
+  }
+]
